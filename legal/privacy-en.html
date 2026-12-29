@@ -8,7 +8,7 @@
 <main>
 <nav><a href="privacy-zh-Hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="privacy-en.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-ja.html" lang="ja" hreflang="ja">日本語</a><a href="privacy-ko.html" lang="ko" hreflang="ko">한국어</a><a href="privacy-th.html" lang="th" hreflang="th">ไทย</a></nav>
 <h1>TrailMemory Privacy Policy</h1>
-<p>TrailMemory · iOS 1.0.34</p>
+<p>TrailMemory · iOS 1.0.40</p>
 <p>Contact the PaceLab（節奏實驗室） development team at <a href="mailto:iliadhsiao@icloud.com">iliadhsiao@icloud.com</a>. No account, advertising SDK, cross-app tracking or developer analytics service is included.</p>
 <section id="device">
 <h2>On-device data</h2>
@@ -18,12 +18,13 @@
 </section>
 <section id="together">
 <h2>What your travel group can see</h2>
-<p>Your nickname in Settings is stored on this iPhone. When you create or join a group, you can change the prefilled nickname for that group before sending it. Saving a profile image on the home screen does not share it with the group.</p>
 <p>Travel together is optional. When you create a group or request to join, TrailMemory uses Cloudflare to process nicknames, group and member IDs, invitations and access credentials. The host sees the applicant’s nickname and verification ID. Approved members see each other’s nicknames, the trip name, meeting place and time, stops, selected GPX segments, plan acknowledgments and arrival status.</p>
 <p>Your default avatar comes from your nickname. You can also choose a photo of yourself on your phone. The app detects faces and crops the photo around the face you select, all on your device. You can crop it manually if automatic framing fails. This feature does not identify you or store or transmit facial recognition templates. All four offline styles redraw the image on your device without sending it to Apple for generation.</p>
 <p>To create an avatar with Apple, choose from 14 style prompts. The app sends the cropped image and the selected style prompt to Apple’s Image Playground system interface only when you tap the button to generate with Apple. Generating an avatar does not automatically share it with the group.</p>
 <p>If you choose to use the avatar in this group, the app uploads only the selected 64 px character image to the group service on Cloudflare. The app does not send the original photo to the group service. Only approved members of this group can see the image. You can remove it at any time. The service also removes it when you leave or the group ends.</p>
-<p>If you choose your character as the default for future movies, the app saves it on your device. Other members’ avatars are never used by default in your movies.</p>
+<p>Your phone stores your nickname and default movie character. You can edit your nickname when creating or joining a group and choose separately whether to share your profile picture. The host can set a movie name and badge for the group. The Cloudflare group service processes the name, badge, border and movie permissions for approved members. For a photo badge it receives only a cropped 64 × 64 thumbnail.</p>
+<p>Permission to appear in other members’ movies is off by default. If you opt in under Team settings, other members’ movies can automatically include your nickname and shared avatar. This does not grant access to your location. Trips, edit versions and exported projects can retain the badge and imported member information even when hidden. You can withdraw permission online. Withdrawal or group closure does not erase saved projects, movies or other copies.</p>
+<p>The service processes message replies, delivery and read status. Senders can see how many people read a message and who they are.</p>
 <p>The service stores quick replies and text you send. Visibility depends on membership at the time of sending and blocks. Members may keep copies. Check for private places like your home before publishing a route. Joining does not automatically send your photo library, health data or entire trip file.</p>
 <p>Depending on the layer and region, street, hiking and satellite or aerial maps in Travel together use OpenFreeMap, Mapterhorn, Taiwan’s NLSC, the Geospatial Information Authority of Japan (GSI), France’s IGN or the U.S. Geological Survey (USGS). Online tile requests cover only the area on screen. The provider may infer the area around the meeting point or a member’s location from these requests. They do not include members’ names or group data.</p>
 <p>Travel together sends a request to your device’s built-in search service only when you tap Search. It includes just the query (a place name or address) and the interface language. Your location and group member data are excluded.</p>
@@ -31,8 +32,8 @@
 </section>
 <section id="location">
 <h2>How group location sharing works</h2>
-<p>“Join only” does not share your live location. Choosing “Join and share location” gives your consent to automatic sharing. Sharing starts only once the host approves your request and the local departure date arrives. Travel together must be open in the foreground, the app must have location permission and the connection must be confirmed. Only other members approved and eligible to receive your location at that point can see it. Sharing stops by the time the group ends. You can cancel before it starts.</p>
-<p>On departure day, you can also opt in manually and choose who can see your location and for how long. The service processes precise coordinates, time and accuracy. To share with members who join later, select them separately. By default, only your latest location is shared. Background updates and a trail of up to 15 points from the last 15 minutes are separate choices.</p>
+<p>Creating or joining without sharing keeps location sharing off. If you choose to create or join and share, automatic sharing starts on or after the local departure date once approved, with the group open in the foreground, location permission and a connection. All eligible members, including those approved later, can see your location. You may cancel while waiting or stop at any time. Sharing stops by group closure.</p>
+<p>When sharing manually, choose recipients and a deadline. Select later arrivals separately. The service processes precise coordinates, time and accuracy. By default only the latest location is shared. Background updates and a trail of up to 15 points from the last 15 minutes are separate choices.</p>
 <p>The service clears location samples when they reach 15 minutes or when sharing expires, changes or stops. You can stop at any time. Offline, your phone stops first. The service needs to receive the request to revoke access early. Meeting points and published routes remain in the group plan. This is not an emergency service.</p>
 </section>
 <section id="notifications">
@@ -52,7 +53,7 @@
 <section id="retention">
 <h2>How long group data stays</h2>
 <p>Your home portrait is saved only on this phone. You can choose to use it in a movie or share it with a group. Changing or removing it on the home screen does not change existing movies or group portraits.</p>
-<p>Groups end no later than 14 days after the meeting time. The service keeps up to 100 recent messages. Single-use invitations last up to 30 minutes. Invitation records may remain for 24 more hours. At closure or expiry, the service clears the plan, nicknames, avatar images, messages, location samples, invitations and older in-group report records. Remaining membership identifiers and access state are scheduled for cleanup 24 hours later.</p>
+<p>Groups end no later than 14 days after the meeting time. The service keeps up to 100 recent messages. Single-use and shared group invitations last up to 30 minutes. Invitation records may remain for 24 more hours. At closure or expiry, the service clears the plan, nicknames, avatar images, messages, location samples, invitations and older in-group report records. Remaining membership identifiers and access state are scheduled for cleanup 24 hours later.</p>
 <p>Submitted support cases are stored separately and survive a member leaving or a group ending or expiring. Open cases are kept for up to 30 days. On closure, the reported text or quick reply code is removed. The rest is deleted within 7 days of closure, with a maximum of 30 days from receipt for the entire case.</p>
 <p>Cloudflare processes your connection IP address. To limit abuse, the service derives a source digest with a daily salt, resets counters daily and schedules group index cleanup 24 hours after the original end time. The app caches group state and pending actions. Clearing local data does not leave the group. These limits cover operational service data. Offline copies, notifications, provider logs and backups may persist separately.</p>
 </section>
