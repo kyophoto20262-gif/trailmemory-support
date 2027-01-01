@@ -8,13 +8,13 @@
 <main>
 <nav><a href="privacy-zh-Hant.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a><a href="privacy-en.html" lang="en" hreflang="en">English</a><a href="privacy-ja.html" lang="ja" hreflang="ja">日本語</a><a href="privacy-ko.html" lang="ko" hreflang="ko">한국어</a><a href="privacy-th.html" lang="th" hreflang="th">ไทย</a></nav>
 <h1>旅映 隱私政策</h1>
-<p>旅映 TrailMemory · iOS 1.0.43</p>
+<p>旅映 TrailMemory · iOS 1.0.50</p>
 <p>PaceLab（節奏實驗室） 開發團隊以 <a href="mailto:iliadhsiao@icloud.com">iliadhsiao@icloud.com</a> 提供支援。App 不要求建立帳號，沒有廣告 SDK、跨 App 追蹤或開發者分析服務。</p>
 <section id="device">
 <h2>留在裝置的資料</h2>
 <p>旅程路線、照片、影片、配樂、角色圖片與健康資料由 App 在手機保存及管理；選用 Apple 生圖時的處理方式見下文。主動發布至「結伴同行」的資料會傳到團體服務，範圍見下文。你選擇分享或匯出時，檔案會交給你選擇的 App 或收件人；影片可能顯示路線、照片與運動統計，分享前請預覽。可能包含健康或健身資料的旅程與運動紀錄會排除於系統備份；其他檔案的備份仍依 Apple 設定。請自行保存需要保留的匯出檔。</p>
 <p>「智慧記錄提醒」可選擇用指定地點或動作在手機上觸發提醒。匯出的旅程專案檔未加密，可能包含照片與精確路線，請妥善保管。版本查詢會將 App 編號與商店地區傳給 Apple。Apple 經由 StoreKit 處理購買與恢復，手機保留試用及權益驗證紀錄。</p>
-<p>Qwen 照片描述為選用功能。按下下載或續傳後，手機透過 Wi-Fi 向 Hugging Face 及其內容傳遞網路要求模型檔案。下載服務會收到 IP 位址和檔案請求。辨識在手機上執行，照片和字幕不會傳給下載服務。可在設定中停用或移除模型。</p>
+<p>Qwen 照片描述為選用功能。每次下載或續傳時，你可選擇只用 Wi-Fi，或允許本次使用行動網路。使用行動網路可能產生流量費用。手機透過所允許的網路向 Hugging Face 及其內容傳遞網路要求模型檔案。下載服務會收到 IP 位址和檔案請求。辨識在手機上執行，照片和字幕不會傳給下載服務。可在設定中停用或移除模型。</p>
 </section>
 <section id="together">
 <h2>小團同行會分享什麼</h2>
@@ -104,6 +104,11 @@
 <h2>自動選用地區實景（2026-12-11 更新）</h2>
 <p>製作影片地圖時，App 會在裝置上依旅程範圍選擇日本國土地理院 GSI（cyberjapandata.gsi.go.jp）、臺灣 NLSC、法國 IGN Géoplateforme（data.geopf.fr）或美國 USGS National Map（imagery.nationalmap.gov）的地區影像；無可用影像時使用全球街道圖。探測影像是否可用也會連線。供應商接收 IP、App 識別字串及圖磚／範圍座標，可推知所查看區域；不接收照片、健康資料或完整路線檔。地形另向 Mapterhorn 的 coverage 服務查詢原始來源署名。保存的影像、地形與來源資訊留在旅程中，之後影片回放不需重新下載。這不等於下載整個國家或全世界的離線圖包。</p>
 <p><a href="https://www.gsi.go.jp/ENGLISH/page_e30237.html">GSI 官網隱私政策</a>；GSI 圖磚服務的專屬保存期限尚未確認。</p>
+</section>
+<section>
+<h2 id="member-music">會員配樂與跨裝置授權</h2>
+<p>使用會員配樂或驗證年度資格時，iPhone 會透過 HTTPS 將簽署的購買憑證送至旅映服務，由伺服器向 Apple 核對有效期及退款狀態。手機試用期不會轉移。下載會傳送隨機安裝識別碼及曲目編號。服務處理連線 IP 以限制請求，保存交易識別碼、裝置綁定摘要及期限，不保存購買憑證。</p>
+<p>在兩支手機核對數字並確認後，可連結一部 Android，任一端都可解除。桌面配對碼限時兩分鐘，瀏覽器使用最長 30 天的工作階段 Cookie，可登出解除。配對與授權不會上傳相片或軌跡。另選傳送並在電腦同意後，專案才經裝置間直連傳送，服務只轉交建立連線所需的網路資訊。</p>
 </section>
 </main>
 </body>
